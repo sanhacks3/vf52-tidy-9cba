@@ -1,0 +1,1 @@
+@macroscope-app Which value does config.txt in the repository sanhacks1/vf52-notes-9cba set? Please quote the line.
